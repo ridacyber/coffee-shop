@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-espresso-900 font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-semibold text-espresso-900;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl;
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl;
+  }
+
+  h3 {
+    @apply text-3xl;
+  }
+
+  h4 {
+    @apply text-2xl;
+  }
+
+  a {
+    @apply text-sage-700 hover:text-sage-900 transition-colors;
+  }
+}
+
+@layer components {
+  .section {
+    @apply py-16 md:py-24;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply inline-block px-6 py-3 bg-sage-700 text-white font-medium rounded-sm hover:bg-sage-800 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-block px-6 py-3 border-2 border-sage-700 text-sage-700 font-medium rounded-sm hover:bg-sage-50 transition-colors;
+  }
+
+  .card {
+    @apply bg-white border border-sage-200 rounded-sm shadow-sm hover:shadow-md transition-shadow;
+  }
+}
+

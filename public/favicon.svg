@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cupGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAC899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B7F73;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="beanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6A5C53;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3D3530;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Coffee Cup -->
+  <rect x="10" y="15" width="44" height="35" rx="3" ry="3" fill="url(#cupGradient)" stroke="#3D3530" stroke-width="1.5"/>
+  
+  <!-- Cup Handle -->
+  <path d="M 54 20 Q 62 20 62 32 Q 62 44 54 44" fill="none" stroke="#8B7F73" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Coffee inside -->
+  <rect x="12" y="18" width="40" height="30" rx="2" ry="2" fill="#5A4A43" opacity="0.8"/>
+  
+  <!-- Coffee Bean highlight -->
+  <ellipse cx="32" cy="28" rx="12" ry="8" fill="url(#beanGradient)" opacity="0.7"/>
+  
+  <!-- Lid -->
+  <rect x="10" y="11" width="44" height="4" rx="2" ry="2" fill="#8B7F73" stroke="#3D3530" stroke-width="1"/>
+  
+  <!-- Highlight for shine -->
+  <ellipse cx="25" cy="13" rx="8" ry="2" fill="#FFFFFF" opacity="0.4"/>
+</svg>
